@@ -55,3 +55,23 @@ function result(mark1){
 }
 const result1 = result(55);
 console.log(result1);
+
+//palindrome approch - two pointer
+
+function ispalindrometp(str){
+    let left = 0;
+    let right = str.length-1;
+
+    while(left <right){
+        if(str[left] !== str[right]){
+            return false;
+        }
+        left++;
+        right--;
+
+    }
+    return true;
+
+
+}
+console.log(isPalindrome("MADAM")); // true
