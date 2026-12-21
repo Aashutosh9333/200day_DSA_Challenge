@@ -109,3 +109,14 @@ for (let product in prices) {
 }
 
 console.log(cheapestProduct, min);
+
+// Object Invert key and value problem
+
+function invertObject(obj){
+    const inverted = {};
+    for (const [key, value] of Object.entries(obj)){
+        inverted[value] = key;
+    }
+    return inverted;
+}
+console.log(invertObject({a:1, b:2, c:3, d:4, z:26}))
