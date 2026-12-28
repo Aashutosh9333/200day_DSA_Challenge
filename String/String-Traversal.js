@@ -1,7 +1,13 @@
 let str ="Aashutosh";
 for (let i = 0; i < str.length; i++) {
     console.log(str[i]);
-    
+}
+
+//while loop
+let i = 0;
+while(i < str,length){
+    console.log(str[i]);
+    i++;
 }
 
 // 1. reverse string
